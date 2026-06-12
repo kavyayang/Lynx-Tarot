@@ -1,20 +1,4 @@
-# 灵启塔罗 · 命运启示录
-
-**ORACULUM TAROT** — 一款 Dark Academia 风格的塔罗占卜单页应用，零外部依赖，纯原生 HTML/CSS/JS。
-
-![灵启塔罗](https://img.shields.io/badge/灵启塔罗-命运启示录-gold)
-
----
-
-## 预览
-
-在浏览器中打开 `index.html` 即可运行，或通过本地服务器：
-
-```bash
-python3 -m http.server 8080
-# 访问 http://localhost:8080
-```
-# 🔮 Lynx Tarot · 灵猫启示录
+# 🔮灵启塔罗 · 命运启示录
 
 > **"命运不常温和，但清明就在眼前。"**
 > 
