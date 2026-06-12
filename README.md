@@ -32,7 +32,7 @@ python3 -m http.server 8080
 
 默认使用本地牌意数据库。如需启用 AI 个性化解牌：
 
-1. 前往 [Deepseek API](https://platform.deepseek.com/) 获取 API Key
+1. 前往 [Deepseek API](https://platform.deepseek.com/) 获取 API Key或其他项目的API
 2. 在 `index.html` 中找到下面这行（约第 653 行）：
 
 ```js
