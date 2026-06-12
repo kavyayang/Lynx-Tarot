@@ -60,6 +60,15 @@ var GEMINI_API_KEY='sk-xxxxxxxxxxxxxxxxxxxxxxxx';
 
 ---
 
+## 预览
+
+在浏览器中打开 `index.html` 即可运行，或通过本地服务器：
+
+```bash
+python3 -m http.server 8080
+# 访问 http://localhost:8080
+```
+
 ## 技术栈
 
 | 模块 | 实现 |
